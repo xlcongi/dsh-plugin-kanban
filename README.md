@@ -24,7 +24,17 @@
    - `KANBAN_URL` — 如 `http://127.0.0.1:5000`
    - `SMART_QUANT_ROOT` — 仓库根，自动拼 `kanban/`
 
-## 安装（本机未发布）
+## 安装
+
+从 GitHub：
+
+```sh
+dsh plugin --profile desktop add xlcongi/dsh-plugin-kanban
+# 或
+dsh plugin --profile desktop add https://github.com/xlcongi/dsh-plugin-kanban
+```
+
+本机路径（开发）：
 
 ```sh
 dsh plugin --profile desktop add D:/trae_projects/smart_quant/dsh-plugin-kanban
