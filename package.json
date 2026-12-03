@@ -1,7 +1,7 @@
 {
   "name": "@xlcongi/dsh-plugin-kanban",
   "version": "0.1.1",
-  "description": "自选股盯盘看板 DSH 插件（本机自用）：启动本地看板、查盈亏、录入/导入持仓。只读公开行情，不下单。非投资建议。注意：npm 上无作用域的 dsh-plugin-kanban@0.0.1 是他人占名，不是本包。",
+  "description": "自选股盯盘看板：在对话里打开看板、查看盈亏、录入或导入持仓。只读公开行情，不下单。非投资建议。",
   "publishConfig": {
     "access": "public"
   },
