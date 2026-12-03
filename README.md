@@ -27,7 +27,7 @@
 
 ## 安装
 
-npm（发布后）：
+npm（已发布 0.1.1）：
 
 ```sh
 dsh plugin --profile desktop add @xlcongi/dsh-plugin-kanban
