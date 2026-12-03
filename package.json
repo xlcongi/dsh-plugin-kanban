@@ -1,0 +1,48 @@
+{
+  "name": "dsh-plugin-kanban",
+  "version": "0.1.0",
+  "description": "自选股盯盘看板 DSH 插件：启动本地看板、查盈亏、录入/导入持仓。只读公开行情，不下单。非投资建议。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "a-share",
+    "watchlist",
+    "holdings",
+    "kanban"
+  ],
+  "license": "MIT",
+  "author": "xlcongi <xlcongi@foxmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xlcongi/dsh-plugin-kanban.git"
+  },
+  "homepage": "https://github.com/xlcongi/dsh-plugin-kanban#readme",
+  "bugs": {
+    "url": "https://github.com/xlcongi/dsh-plugin-kanban/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  }
+}
