@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-kanban",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "自选股盯盘看板 DSH 插件：启动本地看板、查盈亏、录入/导入持仓。只读公开行情，不下单。非投资建议。",
   "type": "module",
   "main": "index.js",

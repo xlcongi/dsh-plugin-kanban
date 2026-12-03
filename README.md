@@ -14,15 +14,19 @@
 | `kanban_refresh` | 全量刷新（写盘） |
 
 > 非投资建议。只读公开行情，**不下单**。不做券商 OCR / 登录。
+>
+> **定位：** 本机自用（需已有 `kanban/` Flask 看板）。尚未捆绑 Python 源码，**不能当市场插件指望别人装了就能用**。
 
 ## 前置
 
-1. 本机已有看板源码：`…/smart_quant/kanban`（含 `app.py`）
+1. 本机已有看板源码（含 `app.py`），并通过下面之一找到：
+   - 环境变量 `KANBAN_HOME`
+   - `SMART_QUANT_ROOT/kanban`
+   - 与本插件同级的 `../kanban`（仓库内开发）
 2. Python 3 + Flask 等看板依赖可用：`py -3 app.py`
-3. 可选环境变量：
-   - `KANBAN_HOME` — 看板目录（强烈建议）
-   - `KANBAN_URL` — 如 `http://127.0.0.1:5000`
-   - `SMART_QUANT_ROOT` — 仓库根，自动拼 `kanban/`
+3. 其它可选：`KANBAN_URL`（如 `http://127.0.0.1:5000`）
+
+`kanban_holdings_set`：**省略 `cash` 时会先读现有现金再保存**，不会隐式写成 0。
 
 ## 安装
 
