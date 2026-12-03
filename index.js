@@ -9,7 +9,7 @@ import { defineTool } from '@deepseek-ai/dsh-tools'
 import { api, baseUrl, ensureBoard, resolveKanbanHome } from './lib/client.js'
 import { formatHoldingsCard, formatSummaryCard } from './lib/format.js'
 
-export const name = 'dsh-plugin-kanban'
+export const name = '@xlcongi/dsh-plugin-kanban'
 export const inject = ['tools']
 
 function textCard(text) {
